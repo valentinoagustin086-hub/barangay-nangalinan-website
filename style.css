@@ -1,0 +1,577 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+
+/* =========================
+   LOGIN
+========================= */
+
+#loginPage{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+    background:
+    linear-gradient(
+        rgba(0,70,45,.85),
+        rgba(0,45,30,.9)
+    ),
+    url("barangay.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.login-box{
+    width:100%;
+    max-width:400px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
+
+.login-box h1{
+    color:#065f46;
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+.login-group{
+    text-align:left;
+    margin-bottom:18px;
+}
+
+.login-group label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:7px;
+}
+
+.login-group input{
+    width:100%;
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#065f46;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.login-btn:hover{
+    background:#047857;
+}
+
+.login-error{
+    display:none;
+    margin-top:15px;
+    padding:10px;
+    background:#fee2e2;
+    color:#b91c1c;
+    border-radius:7px;
+}
+
+
+/* =========================
+   MAIN WEBSITE
+========================= */
+
+#mainWebsite{
+    display:none;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav{
+    background:#065f46;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 12px rgba(0,0,0,.2);
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 18px;
+    font-weight:bold;
+}
+
+nav a:hover,
+nav a.active{
+    background:#10b981;
+}
+
+
+/* =========================
+   HOME
+========================= */
+
+.hero{
+    min-height:550px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.55)
+    ),
+    url("barangay.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+    color:white;
+    padding:30px;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin:10px 0;
+}
+
+.hero-content p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.hero-btn{
+    padding:14px 28px;
+    background:#10b981;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.hero-btn:hover{
+    background:#059669;
+}
+
+
+/* =========================
+   QUICK INFO
+========================= */
+
+.quick-info{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    padding:40px 0;
+}
+
+.quick-card{
+    background:white;
+    padding:28px 20px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.quick-card .icon{
+    font-size:38px;
+}
+
+.quick-card h3{
+    color:#065f46;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section{
+    padding:75px 0;
+    background:white;
+}
+
+.gray-section{
+    background:#f1f5f9;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title h2{
+    color:#065f46;
+    font-size:34px;
+}
+
+.section-title p{
+    color:#777;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.about-box{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.about-box h3{
+    color:#065f46;
+    margin-bottom:10px;
+}
+
+
+/* =========================
+   OFFICIALS
+========================= */
+
+.official-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+}
+
+.official{
+    background:white;
+    padding:25px 15px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.official-photo{
+    width:90px;
+    height:90px;
+    margin:0 auto 15px;
+    border-radius:50%;
+    background:#d1fae5;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:38px;
+}
+
+.official h3{
+    font-size:14px;
+}
+
+.position{
+    color:#059669;
+    font-size:13px;
+}
+
+
+/* =========================
+   SERVICES
+========================= */
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.service{
+    background:white;
+    padding:28px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.service h3{
+    color:#065f46;
+    margin-bottom:10px;
+}
+
+
+/* =========================
+   ANNOUNCEMENTS
+========================= */
+
+.announcement-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.announcement{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.announcement-image{
+    height:130px;
+    background:#065f46;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:50px;
+}
+
+.announcement-content{
+    padding:22px;
+}
+
+.date{
+    color:#059669;
+    font-weight:bold;
+    font-size:14px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.form-container{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group.full{
+    grid-column:1/-1;
+}
+
+.form-group label{
+    font-weight:bold;
+    margin-bottom:7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    padding:13px;
+    border:1px solid #ccc;
+    border-radius:7px;
+    font-size:15px;
+}
+
+.form-group textarea{
+    min-height:130px;
+}
+
+.submit-btn{
+    width:100%;
+    margin-top:25px;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#065f46;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#message{
+    display:none;
+    margin-top:20px;
+    padding:15px;
+    background:#dcfce7;
+    color:#166534;
+    border-radius:8px;
+    text-align:center;
+}
+
+
+/* =========================
+   CONTACTS
+========================= */
+
+.contact-table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+.contact-table th,
+.contact-table td{
+    padding:15px;
+    border:1px solid #ddd;
+    text-align:left;
+}
+
+.contact-table th{
+    background:#065f46;
+    color:white;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+    background:#022c22;
+    color:white;
+    padding:50px 7%;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.footer p{
+    color:#d1d5db;
+}
+
+.copyright{
+    background:#011c16;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1000px){
+
+    .official-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .quick-info{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:800px){
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .services-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .announcement-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:600px){
+
+    nav a{
+        padding:11px 9px;
+        font-size:12px;
+    }
+
+    .hero-content h1{
+        font-size:35px;
+    }
+
+    .quick-info{
+        grid-template-columns:1fr;
+    }
+
+    .official-grid{
+        grid-template-columns:1fr;
+    }
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-group.full{
+        grid-column:auto;
+    }
+
+    .login-box{
+        padding:30px 20px;
+    }
+
+}

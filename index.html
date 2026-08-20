@@ -1,0 +1,884 @@
+1<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Information Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================
+     LOGIN PAGE
+========================= -->
+
+<div id="loginPage">
+
+    <div class="login-box">
+
+        <h1>Login</h1>
+
+        <form id="loginForm">
+
+            <div class="login-group">
+
+                <label for="username">
+                    Username
+                </label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter username"
+                    required
+                >
+
+            </div>
+
+            <div class="login-group">
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+            </div>
+
+            <button
+                type="submit"
+                class="login-btn"
+            >
+                Log In
+            </button>
+
+            <div id="loginError" class="login-error">
+                Invalid username or password.
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     MAIN WEBSITE
+========================= -->
+
+<div id="mainWebsite">
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <ul>
+
+            <li>
+                <a href="#home" class="active">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#about">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="#officials">
+                    Officials
+                </a>
+            </li>
+
+            <li>
+                <a href="#services">
+                    Services
+                </a>
+            </li>
+
+            <li>
+                <a href="#announcements">
+                    Announcements
+                </a>
+            </li>
+
+            <li>
+                <a href="#request">
+                    Online Request
+                </a>
+            </li>
+
+            <li>
+                <a href="#contacts">
+                    Contacts
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- =========================
+         HOME
+    ========================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                Welcome
+            </h1>
+
+            <p>
+                Welcome to our information website.
+            </p>
+
+            <button
+                class="hero-btn"
+                onclick="showSection('services')"
+            >
+                View Services
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- HOME INFORMATION -->
+
+    <div
+        class="container"
+        id="homeInfo"
+    >
+
+        <div class="quick-info">
+
+            <div class="quick-card">
+
+                <div class="icon">
+                    👥
+                </div>
+
+                <h3>
+                    Population
+                </h3>
+
+                <p>
+                    5,250 Residents
+                </p>
+
+            </div>
+
+
+            <div class="quick-card">
+
+                <div class="icon">
+                    🏠
+                </div>
+
+                <h3>
+                    Households
+                </h3>
+
+                <p>
+                    1,120 Households
+                </p>
+
+            </div>
+
+
+            <div class="quick-card">
+
+                <div class="icon">
+                    📍
+                </div>
+
+                <h3>
+                    Location
+                </h3>
+
+                <p>
+                    Baggao, Cagayan
+                </p>
+
+            </div>
+
+
+            <div class="quick-card">
+
+                <div class="icon">
+                    ☎️
+                </div>
+
+                <h3>
+                    Hotline
+                </h3>
+
+                <p>
+                    0994-744-9010
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         ABOUT
+    ========================= -->
+
+    <section
+        class="section"
+        id="about"
+    >
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>
+                    About
+                </h2>
+
+                <p>
+                    Information about the community.
+                </p>
+
+            </div>
+
+
+            <div class="about">
+
+                <div class="about-box">
+
+                    <h3>
+                        Profile
+                    </h3>
+
+                    <p>
+                        This section contains information
+                        about the community, its residents,
+                        activities, and development.
+                    </p>
+
+                </div>
+
+
+                <div class="about-box">
+
+                    <h3>
+                        Vision
+                    </h3>
+
+                    <p>
+                        A peaceful, progressive, resilient,
+                        and united community.
+                    </p>
+
+                    <br>
+
+                    <h3>
+                        Mission
+                    </h3>
+
+                    <p>
+                        To provide efficient services and
+                        support the welfare of the community.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         OFFICIALS
+    ========================= -->
+
+    <section
+        class="section gray-section"
+        id="officials"
+    >
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>
+                    Officials
+                </h2>
+
+                <p>
+                    List of officials.
+                </p>
+
+            </div>
+
+
+            <div class="official-grid">
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>AGATHON RESPICIO</h3>
+                    <p class="position">Barangay Captain</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>MARIALYN ALCANSADO</h3>
+                    <p class="position">Barangay Kagawad</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>JOVENCIO FLORES</h3>
+                    <p class="position">Barangay Kagawad</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>EFREN DUCA</h3>
+                    <p class="position">Barangay Kagawad</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>ZALDY BUNUAN</h3>
+                    <p class="position">Barangay Kagawad</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>JIMMY VUELTA</h3>
+                    <p class="position">Barangay Kagawad</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>LITO TUMBAL</h3>
+                    <p class="position">Barangay Kagawad</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>JOSE RANDY PALOMARES</h3>
+                    <p class="position">Barangay Kagawad</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>WINNIE ROSE MORGADO</h3>
+                    <p class="position">Secretary</p>
+                </div>
+
+                <div class="official">
+                    <div class="official-photo">👤</div>
+                    <h3>NERINA DUCA</h3>
+                    <p class="position">Treasurer</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SERVICES
+    ========================= -->
+
+    <section
+        class="section"
+        id="services"
+    >
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>
+                    Services
+                </h2>
+
+                <p>
+                    Available services.
+                </p>
+
+            </div>
+
+
+            <div class="services-grid">
+
+                <div class="service">
+                    <h3>📄 Barangay Clearance</h3>
+                    <p>
+                        Request a barangay clearance
+                        for lawful purposes.
+                    </p>
+                </div>
+
+                <div class="service">
+                    <h3>📝 Certificate of Residency</h3>
+                    <p>
+                        Certification of residency.
+                    </p>
+                </div>
+
+                <div class="service">
+                    <h3>💰 Certificate of Indigency</h3>
+                    <p>
+                        Certification for qualified residents.
+                    </p>
+                </div>
+
+                <div class="service">
+                    <h3>⚖️ Katarungang Pambarangay</h3>
+                    <p>
+                        Assistance in resolving disputes.
+                    </p>
+                </div>
+
+                <div class="service">
+                    <h3>🏥 Health Services</h3>
+                    <p>
+                        Health programs and activities.
+                    </p>
+                </div>
+
+                <div class="service">
+                    <h3>🚨 Emergency Assistance</h3>
+                    <p>
+                        Assistance during emergencies.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ANNOUNCEMENTS
+    ========================= -->
+
+    <section
+        class="section gray-section"
+        id="announcements"
+    >
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>
+                    Announcements
+                </h2>
+
+                <p>
+                    Latest announcements and activities.
+                </p>
+
+            </div>
+
+
+            <div class="announcement-grid">
+
+                <div class="announcement">
+
+                    <div class="announcement-image">
+                        📢
+                    </div>
+
+                    <div class="announcement-content">
+
+                        <span class="date">
+                            August 14, 2026
+                        </span>
+
+                        <h3>
+                            Barangay Clean-Up Drive
+                        </h3>
+
+                        <p>
+                            Community clean-up activity.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="announcement">
+
+                    <div class="announcement-image">
+                        🏥
+                    </div>
+
+                    <div class="announcement-content">
+
+                        <span class="date">
+                            August 12, 2026
+                        </span>
+
+                        <h3>
+                            Barangay Health Program
+                        </h3>
+
+                        <p>
+                            Community health program.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="announcement">
+
+                    <div class="announcement-image">
+                        🏛️
+                    </div>
+
+                    <div class="announcement-content">
+
+                        <span class="date">
+                            August 10, 2026
+                        </span>
+
+                        <h3>
+                            Barangay Assembly
+                        </h3>
+
+                        <p>
+                            Community assembly and meeting.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ONLINE REQUEST
+    ========================= -->
+
+    <section
+        class="section"
+        id="request"
+    >
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>
+                    Online Request
+                </h2>
+
+                <p>
+                    Submit your document request.
+                </p>
+
+            </div>
+
+
+            <div class="form-container">
+
+                <form id="requestForm">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label>
+                                First Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="firstName"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>
+                                Last Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="lastName"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>
+                                Contact Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="contact"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>
+                                Purok
+                            </label>
+
+                            <select id="purok" required>
+
+                                <option value="">
+                                    Select Purok
+                                </option>
+
+                                <option>Purok 1</option>
+                                <option>Purok 2</option>
+                                <option>Purok 3</option>
+                                <option>Purok 4</option>
+                                <option>Purok 5</option>
+                                <option>Purok 6</option>
+                                <option>Purok 7</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group full">
+
+                            <label>
+                                Document Requested
+                            </label>
+
+                            <select
+                                id="documentType"
+                                required
+                            >
+
+                                <option value="">
+                                    Select Document
+                                </option>
+
+                                <option>
+                                    Barangay Clearance
+                                </option>
+
+                                <option>
+                                    Certificate of Residency
+                                </option>
+
+                                <option>
+                                    Certificate of Indigency
+                                </option>
+
+                                <option>
+                                    Business Clearance
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group full">
+
+                            <label>
+                                Purpose
+                            </label>
+
+                            <textarea
+                                id="purpose"
+                                required
+                            ></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                    >
+                        Submit Request
+                    </button>
+
+                    <div id="message"></div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACTS
+    ========================= -->
+
+    <section
+        class="section gray-section"
+        id="contacts"
+    >
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>
+                    Contacts
+                </h2>
+
+                <p>
+                    Contact information.
+                </p>
+
+            </div>
+
+
+            <table class="contact-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Office / Service
+                        </th>
+
+                        <th>
+                            Contact Number
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Barangay Hall</td>
+                        <td>0994-744-9010</td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            Barangay Captain -
+                            Agathon Respicio
+                        </td>
+
+                        <td>
+                            0994-744-9010
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            Emergency Contact
+                        </td>
+
+                        <td>
+                            0994-744-9010
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>Information Website</h3>
+                <p>
+                    Community information and services.
+                </p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>
+                    0994-744-9010
+                </p>
+            </div>
+
+            <div>
+                <h3>Services</h3>
+                <p>
+                    Online document requests
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <div class="copyright">
+
+        © 2026 All Rights Reserved.
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
